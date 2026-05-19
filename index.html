@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teoría de Colas</title>
+  <link rel="stylesheet" href="CSS/style.css"/>
+</head>
+<body>
+
+<header>
+    <div class="chip">Investigación de Operaciones</div>
+  <h1>Teoría de <span>Colas</span></h1>
+  <p>¿Por qué a veces la fila avanza rápido y otras veces no? Las matemáticas tienen la respuesta.</p>
+</header>
+
+<div class="cola-wrap">
+  <p class="etiqueta">Así funciona una cola</p>
+  <div class="cola-fila">
+    <div class="persona">🧍</div>
+    <div class="persona">🧍</div>
+    <div class="persona">🧍</div>
+    <div class="persona">🧍</div>
+    <div class="persona">🧍</div>
+    <span class="flecha">→</span>
+    <div class="servidor">⚙️</div>
+  </div>
+  <div class="cola-leyenda">
+    <span>👥 Personas llegando</span>
+    <span>⚙️ Servidor atendiendo</span>
+  </div>
+</div>
+
+<main>
+ 
+  <div class="card">
+    <span class="num">01 — ¿Qué es?</span>
+    <h2>La ciencia de la espera</h2>
+    <p>
+      La teoría de colas estudia qué pasa cuando hay personas (o datos, o autos) que llegan
+      a un punto de atención y deben esperar. Su objetivo es responder:
+      <strong>¿cuánto tiempo espera alguien? ¿Cuántas personas se acumulan?</strong>
+      Con eso se puede diseñar el sistema para que sea justo y eficiente.
+    </p>
+  </div>
+ 
+  <!-- PARTES -->
+  <div class="card">
+    <span class="num">02 — ¿Cómo funciona?</span>
+    <h2>Todo sistema de colas tiene 3 partes</h2>
+    <div class="partes">
+      <div class="parte">
+        <span class="ico">🚶</span>
+        <div>
+          <strong>Las llegadas</strong>
+          <span>Las personas o cosas que van llegando, una por una o en grupos.</span>
+        </div>
+      </div>
+      <div class="parte">
+        <span class="ico">⏳</span>
+        <div>
+          <strong>La fila (cola)</strong>
+          <span>El espacio donde esperan hasta ser atendidas. Puede ser limitado o ilimitado.</span>
+        </div>
+      </div>
+      <div class="parte">
+        <span class="ico">🏧</span>
+        <div>
+          <strong>El servidor</strong>
+          <span>Quien o qué atiende: una cajera, un médico, un router, un computador.</span>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="dato">
+      <span class="big">⚡</span>
+      <p>
+        <strong>La clave: si llegan más rápido de lo que se atienden, la cola crece para siempre.</strong>
+        Si se atienden más rápido de lo que llegan, el sistema funciona bien.
+      </p>
+    </div>
+  </div>
+ 
+
+  <div class="card">
+    <span class="num">03 — Ejemplos reales</span>
+    <h2>Lo ves todos los días</h2>
+    <p>Esta teoría se aplica en muchos lugares que ya conoces:</p>
+    <div class="ejemplos">
+      <div class="ej">
+        <div class="ico">🏦</div>
+        <strong>Banco</strong>
+        <span>Ventanillas y turno de espera</span>
+      </div>
+      <div class="ej">
+        <div class="ico">🏥</div>
+        <strong>Hospital</strong>
+        <span>Urgencias y citas medicas</span>
+      </div>
+      <div class="ej">
+        <div class="ico">🛒</div>
+        <strong>Supermercado</strong>
+        <span>Cajas rápidas vs normales</span>
+      </div>
+      <div class="ej">
+        <div class="ico">📶</div>
+        <strong>Internet</strong>
+        <span>Datos haciendo fila en un router</span>
+      </div>
+      <div class="ej">
+        <div class="ico">✈️</div>
+        <strong>Aeropuerto</strong>
+        <span>Check-in y migración</span>
+      </div>
+    </div>
+  </div>
+ 
+
+  <div class="card">
+    <span class="num">04 — Conclusión</span>
+    <h2>¿Para qué sirve saber esto?</h2>
+    <p>
+      Gracias a la teoría de colas, las empresas y los gobiernos pueden
+      <strong>calcular cuántos servidores necesitan</strong> para que nadie espere demasiado,
+      sin tampoco gastar de más. Es matemática que mejora la vida real:
+      menos tiempo perdido, mejor servicio, decisiones más inteligentes.
+    </p>
+  </div>
+ 
+</main>
+ 
+<footer>
+  Teoría de Colas · <strong>A.K. Erlang, 1909</strong> · Investigación de Operaciones
+</footer>
+ 
+</body>
+</html>
